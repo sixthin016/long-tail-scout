@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-11T05:04:03.019Z",
-  "finishedAt": "2026-12-11T05:05:02.369Z",
-  "mode": "public",
-  "discoveredCount": 20,
-  "screenedCount": 5,
-  "checkedCount": 5,
+  "generatedAt": "2026-12-11T05:33:38.650Z",
+  "finishedAt": "2026-12-11T05:36:00.816Z",
+  "mode": "analyst",
+  "discoveredCount": 40,
+  "screenedCount": 24,
+  "checkedCount": 8,
   "discoverErrors": [],
   "summary": {
-    "pass": 1,
-    "watch": 4,
-    "risky": 0
+    "pass": 5,
+    "watch": 1,
+    "risky": 2
   },
   "results": [
     {
-      "poolAddress": "8toqLMV3cAuFXHUVCBDKhoJh4pfqdy6LKcQpAtCeimmX",
-      "name": "STRN / SOL",
-      "baseMint": "9B7u5Mo6GrFCC4E94KWPaEYZecCa8dJLJbSpvMJTcN9",
-      "quoteMint": "So11111111111111111111111111111111111111112",
-      "baseSymbol": "STRN",
-      "quoteSymbol": "SOL",
-      "createdAt": "2026-12-11T05:03:22Z",
-      "priceUsd": 0.00003792935344274638,
-      "fdvUsd": 37933.46789,
-      "marketCapUsd": null,
-      "liquidityUsd": 68715.1674,
-      "volume24hUsd": 12793.3919538682,
-      "volume1hUsd": 12793.3919538682,
-      "buys24h": 24,
-      "sells24h": 13,
-      "txns24h": 37,
-      "priceChange24hPct": 17.68,
-      "priceChange1hPct": 17.68,
-      "dexId": "pumpswap",
-      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/8toqLMV3cAuFXHUVCBDKhoJh4pfqdy6LKcQpAtCeimmX",
-      "score": 75,
+      "poolAddress": "DQ9weJhfiU4iL5LUoeshDrm5KxDHCMiSbnnKJz7buMcf",
+      "name": "YZY / USDC",
+      "baseMint": "DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "baseSymbol": "YZY",
+      "quoteSymbol": "USDC",
+      "createdAt": "2025-08-17T14:06:00Z",
+      "priceUsd": 0.288804723,
+      "fdvUsd": 288804534.317076,
+      "marketCapUsd": 86342086.2502723,
+      "liquidityUsd": 37259986.5899,
+      "volume24hUsd": 196077.168694972,
+      "volume1hUsd": 3.9908885535,
+      "buys24h": 2677,
+      "sells24h": 2616,
+      "txns24h": 5293,
+      "priceChange24hPct": -0.05,
+      "priceChange1hPct": 0,
+      "dexId": "meteora",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/DQ9weJhfiU4iL5LUoeshDrm5KxDHCMiSbnnKJz7buMcf",
+      "score": 80,
       "verdict": "PASS",
       "hardFail": null,
       "checks": [
@@ -41,36 +41,36 @@
           "id": "liquidity",
           "label": "Liquidity",
           "status": "pass",
-          "detail": "$68.7K in pool",
+          "detail": "$37.26M in pool",
           "points": 20
         },
         {
           "id": "volume",
           "label": "24h volume",
           "status": "pass",
-          "detail": "$12.8K traded in 24h",
+          "detail": "$196.1K traded in 24h",
           "points": 10
         },
         {
           "id": "flow",
           "label": "Buy/sell flow",
           "status": "pass",
-          "detail": "24 buys vs 13 sells (24h)",
+          "detail": "2677 buys vs 2616 sells (24h)",
           "points": 5
         },
         {
           "id": "fdv-ratio",
           "label": "FDV / liquidity",
           "status": "pass",
-          "detail": "FDV $37.9K is 0.6x liquidity",
+          "detail": "FDV $288.80M is 7.8x liquidity",
           "points": 5
         },
         {
           "id": "age",
           "label": "Pool age",
           "status": "pass",
-          "detail": "launched 1 min ago",
-          "points": 5
+          "detail": "launched 11535h ago",
+          "points": 0
         },
         {
           "id": "mint-auth",
@@ -97,85 +97,412 @@
           "id": "holders",
           "label": "Holder concentration",
           "status": "unknown",
-          "detail": "unavailable (RPC getTokenLargestAccounts: Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode)",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
           "points": 0
         },
         {
           "id": "gt-score",
           "label": "CoinGecko GT Score",
-          "status": "unknown",
-          "detail": "needs Analyst API key",
-          "points": 0
+          "status": "pass",
+          "detail": "GT Score 84.00000000000001",
+          "points": 10
         }
       ],
       "reasons": [],
-      "solscanUrl": "https://solscan.io/token/9B7u5Mo6GrFCC4E94KWPaEYZecCa8dJLJbSpvMJTcN9",
+      "solscanUrl": "https://solscan.io/token/DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY",
       "onchainOk": true,
       "holdersUnknown": true,
-      "gtScore": null,
+      "gtScore": 84.00000000000001,
       "isNew": true,
       "verdictChanged": false,
       "prevVerdict": null
     },
     {
-      "poolAddress": "6RdLrJChNE43xpsYvyPQH6p6nw1fxr1YAqjFLBnetuxm",
-      "name": "QBTC / SOL",
-      "baseMint": "BCoEQBztfNPtyFhBmp2fmr79a7nYJ3RzPX5VA3J91unU",
+      "poolAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "baseMint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "baseSymbol": "TRUMP",
+      "quoteSymbol": "USDC",
+      "createdAt": "2025-01-18T06:53:58Z",
+      "priceUsd": 0.7348229781,
+      "fdvUsd": 734822011.784248,
+      "marketCapUsd": 230637444.70253,
+      "liquidityUsd": 3252054.4109,
+      "volume24hUsd": 1019594.14648632,
+      "volume1hUsd": 38114.3763724854,
+      "buys24h": 1681,
+      "sells24h": 1988,
+      "txns24h": 3669,
+      "priceChange24hPct": -4.87,
+      "priceChange1hPct": -1.3,
+      "dexId": "meteora",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "score": 60,
+      "verdict": "WATCH",
+      "hardFail": null,
+      "checks": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "status": "pass",
+          "detail": "$3.25M in pool",
+          "points": 20
+        },
+        {
+          "id": "volume",
+          "label": "24h volume",
+          "status": "pass",
+          "detail": "$1.02M traded in 24h",
+          "points": 10
+        },
+        {
+          "id": "flow",
+          "label": "Buy/sell flow",
+          "status": "warn",
+          "detail": "1681 buys vs 1988 sells (24h)",
+          "points": 0
+        },
+        {
+          "id": "fdv-ratio",
+          "label": "FDV / liquidity",
+          "status": "fail",
+          "detail": "FDV $734.82M is 226.0x liquidity — inflated",
+          "points": -10
+        },
+        {
+          "id": "age",
+          "label": "Pool age",
+          "status": "pass",
+          "detail": "launched 16607h ago",
+          "points": 0
+        },
+        {
+          "id": "mint-auth",
+          "label": "Mint authority",
+          "status": "pass",
+          "detail": "renounced — no new tokens can be minted",
+          "points": 20
+        },
+        {
+          "id": "freeze-auth",
+          "label": "Freeze authority",
+          "status": "pass",
+          "detail": "renounced — holdings cannot be frozen",
+          "points": 10
+        },
+        {
+          "id": "extensions",
+          "label": "Token extensions",
+          "status": "pass",
+          "detail": "none",
+          "points": 0
+        },
+        {
+          "id": "holders",
+          "label": "Holder concentration",
+          "status": "unknown",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
+          "points": 0
+        },
+        {
+          "id": "gt-score",
+          "label": "CoinGecko GT Score",
+          "status": "pass",
+          "detail": "GT Score 87.01298701298701",
+          "points": 10
+        }
+      ],
+      "reasons": [
+        "1681 buys vs 1988 sells (24h)",
+        "FDV $734.82M is 226.0x liquidity — inflated"
+      ],
+      "solscanUrl": "https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "onchainOk": true,
+      "holdersUnknown": true,
+      "gtScore": 87.01298701298701,
+      "isNew": true,
+      "verdictChanged": false,
+      "prevVerdict": null
+    },
+    {
+      "poolAddress": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+      "name": "CASH / USDC",
+      "baseMint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "baseSymbol": "CASH",
+      "quoteSymbol": "USDC",
+      "createdAt": "2026-05-01T00:07:21Z",
+      "priceUsd": 1.0025094806,
+      "fdvUsd": 137841963.014879,
+      "marketCapUsd": 137841963.014879,
+      "liquidityUsd": 2676320.6819,
+      "volume24hUsd": 3884674.31712494,
+      "volume1hUsd": 314186.188206102,
+      "buys24h": 15086,
+      "sells24h": 20208,
+      "txns24h": 35294,
+      "priceChange24hPct": 0.1,
+      "priceChange1hPct": 0.29,
+      "dexId": "orca",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+      "score": -25,
+      "verdict": "RISKY",
+      "hardFail": "mint authority still live",
+      "checks": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "status": "pass",
+          "detail": "$2.68M in pool",
+          "points": 20
+        },
+        {
+          "id": "volume",
+          "label": "24h volume",
+          "status": "pass",
+          "detail": "$3.88M traded in 24h",
+          "points": 10
+        },
+        {
+          "id": "flow",
+          "label": "Buy/sell flow",
+          "status": "warn",
+          "detail": "15086 buys vs 20208 sells (24h)",
+          "points": 0
+        },
+        {
+          "id": "fdv-ratio",
+          "label": "FDV / liquidity",
+          "status": "fail",
+          "detail": "FDV $137.84M is 51.5x liquidity — inflated",
+          "points": -10
+        },
+        {
+          "id": "age",
+          "label": "Pool age",
+          "status": "pass",
+          "detail": "launched 5381h ago",
+          "points": 0
+        },
+        {
+          "id": "mint-auth",
+          "label": "Mint authority",
+          "status": "fail",
+          "detail": "LIVE — dev can mint new tokens at will",
+          "points": -40
+        },
+        {
+          "id": "freeze-auth",
+          "label": "Freeze authority",
+          "status": "fail",
+          "detail": "LIVE — dev can freeze holder accounts",
+          "points": -15
+        },
+        {
+          "id": "extensions",
+          "label": "Token extensions",
+          "status": "pass",
+          "detail": "only benign: MintCloseAuthority, NonTransferableAccount, ImmutableOwner, ConfidentialTransferMint, ConfidentialTransferAccount, MetadataPointer, TokenMetadata",
+          "points": 0
+        },
+        {
+          "id": "holders",
+          "label": "Holder concentration",
+          "status": "unknown",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
+          "points": 0
+        },
+        {
+          "id": "gt-score",
+          "label": "CoinGecko GT Score",
+          "status": "pass",
+          "detail": "GT Score 79.22077922077922",
+          "points": 10
+        }
+      ],
+      "reasons": [
+        "15086 buys vs 20208 sells (24h)",
+        "FDV $137.84M is 51.5x liquidity — inflated",
+        "LIVE — dev can mint new tokens at will",
+        "LIVE — dev can freeze holder accounts"
+      ],
+      "solscanUrl": "https://solscan.io/token/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "onchainOk": true,
+      "holdersUnknown": true,
+      "gtScore": 79.22077922077922,
+      "isNew": true,
+      "verdictChanged": false,
+      "prevVerdict": null
+    },
+    {
+      "poolAddress": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "name": "SPCX / USDC",
+      "baseMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "baseSymbol": "SPCX",
+      "quoteSymbol": "USDC",
+      "createdAt": "2026-06-12T15:57:12Z",
+      "priceUsd": 136.6299670907,
+      "fdvUsd": 14821586.9311373,
+      "marketCapUsd": 14821587.1250153,
+      "liquidityUsd": 2570752.9358,
+      "volume24hUsd": 3802737.44226582,
+      "volume1hUsd": 3560.7033169588,
+      "buys24h": 10467,
+      "sells24h": 12414,
+      "txns24h": 22881,
+      "priceChange24hPct": -0.41,
+      "priceChange1hPct": 0.38,
+      "dexId": "raydium-clmm",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "score": -10,
+      "verdict": "RISKY",
+      "hardFail": "mint authority still live",
+      "checks": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "status": "pass",
+          "detail": "$2.57M in pool",
+          "points": 20
+        },
+        {
+          "id": "volume",
+          "label": "24h volume",
+          "status": "pass",
+          "detail": "$3.80M traded in 24h",
+          "points": 10
+        },
+        {
+          "id": "flow",
+          "label": "Buy/sell flow",
+          "status": "warn",
+          "detail": "10467 buys vs 12414 sells (24h)",
+          "points": 0
+        },
+        {
+          "id": "fdv-ratio",
+          "label": "FDV / liquidity",
+          "status": "pass",
+          "detail": "FDV $14.82M is 5.8x liquidity",
+          "points": 5
+        },
+        {
+          "id": "age",
+          "label": "Pool age",
+          "status": "pass",
+          "detail": "launched 4358h ago",
+          "points": 0
+        },
+        {
+          "id": "mint-auth",
+          "label": "Mint authority",
+          "status": "fail",
+          "detail": "LIVE — dev can mint new tokens at will",
+          "points": -40
+        },
+        {
+          "id": "freeze-auth",
+          "label": "Freeze authority",
+          "status": "fail",
+          "detail": "LIVE — dev can freeze holder accounts",
+          "points": -15
+        },
+        {
+          "id": "extensions",
+          "label": "Token extensions",
+          "status": "pass",
+          "detail": "only benign: MetadataPointer, NonTransferableAccount, ImmutableOwner, Unknown(26), ConfidentialTransferMint, ConfidentialTransferAccount, Unknown(25), TokenMetadata",
+          "points": 0
+        },
+        {
+          "id": "holders",
+          "label": "Holder concentration",
+          "status": "unknown",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
+          "points": 0
+        },
+        {
+          "id": "gt-score",
+          "label": "CoinGecko GT Score",
+          "status": "pass",
+          "detail": "GT Score 62.83116883116884",
+          "points": 10
+        }
+      ],
+      "reasons": [
+        "10467 buys vs 12414 sells (24h)",
+        "LIVE — dev can mint new tokens at will",
+        "LIVE — dev can freeze holder accounts"
+      ],
+      "solscanUrl": "https://solscan.io/token/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "onchainOk": true,
+      "holdersUnknown": true,
+      "gtScore": 62.83116883116884,
+      "isNew": true,
+      "verdictChanged": false,
+      "prevVerdict": null
+    },
+    {
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "baseMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
       "quoteMint": "So11111111111111111111111111111111111111112",
-      "baseSymbol": "QBTC",
+      "baseSymbol": "CLAUDIA",
       "quoteSymbol": "SOL",
-      "createdAt": "2026-12-11T05:03:35Z",
-      "priceUsd": 0.000005792429793586435,
-      "fdvUsd": 5769.26437,
-      "marketCapUsd": null,
-      "liquidityUsd": 10347.4493,
-      "volume24hUsd": 524.8124873993,
-      "volume1hUsd": 524.8124873993,
-      "buys24h": 15,
-      "sells24h": 1,
-      "txns24h": 16,
-      "priceChange24hPct": 0.116,
-      "priceChange1hPct": 0.116,
+      "createdAt": "2026-10-07T01:44:30Z",
+      "priceUsd": 0.01086343096,
+      "fdvUsd": 10279096.8784121,
+      "marketCapUsd": 10279096.878423,
+      "liquidityUsd": 476869.8944,
+      "volume24hUsd": 826173.768584911,
+      "volume1hUsd": 86644.0768053241,
+      "buys24h": 3794,
+      "sells24h": 3556,
+      "txns24h": 7350,
+      "priceChange24hPct": -16.92,
+      "priceChange1hPct": -5.17,
       "dexId": "pumpswap",
-      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/6RdLrJChNE43xpsYvyPQH6p6nw1fxr1YAqjFLBnetuxm",
-      "score": 62,
-      "verdict": "WATCH",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "score": 75,
+      "verdict": "PASS",
       "hardFail": null,
       "checks": [
         {
           "id": "liquidity",
           "label": "Liquidity",
           "status": "pass",
-          "detail": "$10.3K in pool",
-          "points": 12
+          "detail": "$476.9K in pool",
+          "points": 20
         },
         {
           "id": "volume",
           "label": "24h volume",
           "status": "pass",
-          "detail": "$525 traded in 24h",
-          "points": 5
+          "detail": "$826.2K traded in 24h",
+          "points": 10
         },
         {
           "id": "flow",
           "label": "Buy/sell flow",
           "status": "pass",
-          "detail": "15 buys vs 1 sells (24h)",
+          "detail": "3794 buys vs 3556 sells (24h)",
           "points": 5
         },
         {
           "id": "fdv-ratio",
           "label": "FDV / liquidity",
-          "status": "pass",
-          "detail": "FDV $5.8K is 0.6x liquidity",
-          "points": 5
+          "status": "warn",
+          "detail": "FDV $10.28M is 21.6x liquidity",
+          "points": 0
         },
         {
           "id": "age",
           "label": "Pool age",
           "status": "pass",
-          "detail": "launched 1 min ago",
-          "points": 5
+          "detail": "launched 1564h ago",
+          "points": 0
         },
         {
           "id": "mint-auth",
@@ -208,79 +535,294 @@
         {
           "id": "gt-score",
           "label": "CoinGecko GT Score",
-          "status": "unknown",
-          "detail": "needs Analyst API key",
+          "status": "pass",
+          "detail": "GT Score 82.10396103896103",
+          "points": 10
+        }
+      ],
+      "reasons": [
+        "FDV $10.28M is 21.6x liquidity"
+      ],
+      "solscanUrl": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "onchainOk": true,
+      "holdersUnknown": true,
+      "gtScore": 82.10396103896103,
+      "isNew": true,
+      "verdictChanged": false,
+      "prevVerdict": null
+    },
+    {
+      "poolAddress": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "name": "TripleT / SOL",
+      "baseMint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "baseSymbol": "TripleT",
+      "quoteSymbol": "SOL",
+      "createdAt": "2026-02-24T08:43:46Z",
+      "priceUsd": 0.002170933413,
+      "fdvUsd": 2170638.80537106,
+      "marketCapUsd": 2170638.80543008,
+      "liquidityUsd": 260218.262,
+      "volume24hUsd": 242470.400488377,
+      "volume1hUsd": 3475.7643317974,
+      "buys24h": 1760,
+      "sells24h": 1523,
+      "txns24h": 3283,
+      "priceChange24hPct": -10.97,
+      "priceChange1hPct": -0.61,
+      "dexId": "pumpswap",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "score": 80,
+      "verdict": "PASS",
+      "hardFail": null,
+      "checks": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "status": "pass",
+          "detail": "$260.2K in pool",
+          "points": 20
+        },
+        {
+          "id": "volume",
+          "label": "24h volume",
+          "status": "pass",
+          "detail": "$242.5K traded in 24h",
+          "points": 10
+        },
+        {
+          "id": "flow",
+          "label": "Buy/sell flow",
+          "status": "pass",
+          "detail": "1760 buys vs 1523 sells (24h)",
+          "points": 5
+        },
+        {
+          "id": "fdv-ratio",
+          "label": "FDV / liquidity",
+          "status": "pass",
+          "detail": "FDV $2.17M is 8.3x liquidity",
+          "points": 5
+        },
+        {
+          "id": "age",
+          "label": "Pool age",
+          "status": "pass",
+          "detail": "launched 6957h ago",
           "points": 0
+        },
+        {
+          "id": "mint-auth",
+          "label": "Mint authority",
+          "status": "pass",
+          "detail": "renounced — no new tokens can be minted",
+          "points": 20
+        },
+        {
+          "id": "freeze-auth",
+          "label": "Freeze authority",
+          "status": "pass",
+          "detail": "renounced — holdings cannot be frozen",
+          "points": 10
+        },
+        {
+          "id": "extensions",
+          "label": "Token extensions",
+          "status": "pass",
+          "detail": "only benign: MetadataPointer, TokenMetadata",
+          "points": 0
+        },
+        {
+          "id": "holders",
+          "label": "Holder concentration",
+          "status": "unknown",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
+          "points": 0
+        },
+        {
+          "id": "gt-score",
+          "label": "CoinGecko GT Score",
+          "status": "pass",
+          "detail": "GT Score 58.55771428571429",
+          "points": 10
         }
       ],
       "reasons": [],
-      "solscanUrl": "https://solscan.io/token/BCoEQBztfNPtyFhBmp2fmr79a7nYJ3RzPX5VA3J91unU",
+      "solscanUrl": "https://solscan.io/token/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
       "onchainOk": true,
       "holdersUnknown": true,
-      "gtScore": null,
+      "gtScore": 58.55771428571429,
       "isNew": true,
       "verdictChanged": false,
       "prevVerdict": null
     },
     {
-      "poolAddress": "Bpo4eqLso6GQ7sYVMz3es6nCebCcN4iwES7kKQsyKzE2",
-      "name": "Comeandsee / SOL",
-      "baseMint": "HAYCQiyZ8TGEXsRZLFbdq6jNFMYxBjFpnVvhZXFspump",
+      "poolAddress": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "name": "ETCHY / SOL",
+      "baseMint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "quoteMint": "So11111111111111111111111111111111111111112",
-      "baseSymbol": "Comeandsee",
+      "baseSymbol": "ETCHY",
       "quoteSymbol": "SOL",
-      "createdAt": "2026-12-11T05:03:21Z",
-      "priceUsd": 4.824067393196896e-7,
-      "fdvUsd": 2390.625248,
-      "marketCapUsd": null,
-      "liquidityUsd": 4407.0385,
-      "volume24hUsd": 1439.0024069297,
-      "volume1hUsd": 1439.0024069297,
-      "buys24h": 46,
-      "sells24h": 29,
-      "txns24h": 75,
-      "priceChange24hPct": -26.641,
-      "priceChange1hPct": -26.641,
-      "dexId": "pump-fun",
-      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/Bpo4eqLso6GQ7sYVMz3es6nCebCcN4iwES7kKQsyKzE2",
-      "score": 55,
-      "verdict": "WATCH",
+      "createdAt": "2026-11-20T20:35:34Z",
+      "priceUsd": 0.005972568297,
+      "fdvUsd": 5252592.27312303,
+      "marketCapUsd": 5256783.23855142,
+      "liquidityUsd": 223117.7112,
+      "volume24hUsd": 968585.597283797,
+      "volume1hUsd": 31676.0570826488,
+      "buys24h": 4403,
+      "sells24h": 3707,
+      "txns24h": 8110,
+      "priceChange24hPct": 51.04,
+      "priceChange1hPct": -2.6,
+      "dexId": "meteora",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "score": 70,
+      "verdict": "PASS",
       "hardFail": null,
       "checks": [
         {
           "id": "liquidity",
           "label": "Liquidity",
-          "status": "warn",
-          "detail": "very thin: $4.4K in pool",
-          "points": 0
+          "status": "pass",
+          "detail": "$223.1K in pool",
+          "points": 20
         },
         {
           "id": "volume",
           "label": "24h volume",
           "status": "pass",
-          "detail": "$1.4K traded in 24h",
+          "detail": "$968.6K traded in 24h",
           "points": 10
         },
         {
           "id": "flow",
           "label": "Buy/sell flow",
           "status": "pass",
-          "detail": "46 buys vs 29 sells (24h)",
+          "detail": "4403 buys vs 3707 sells (24h)",
           "points": 5
         },
         {
           "id": "fdv-ratio",
           "label": "FDV / liquidity",
-          "status": "pass",
-          "detail": "FDV $2.4K is 0.5x liquidity",
-          "points": 5
+          "status": "warn",
+          "detail": "FDV $5.25M is 23.5x liquidity",
+          "points": 0
         },
         {
           "id": "age",
           "label": "Pool age",
           "status": "pass",
-          "detail": "launched 1 min ago",
+          "detail": "launched 489h ago",
+          "points": 0
+        },
+        {
+          "id": "mint-auth",
+          "label": "Mint authority",
+          "status": "pass",
+          "detail": "renounced — no new tokens can be minted",
+          "points": 20
+        },
+        {
+          "id": "freeze-auth",
+          "label": "Freeze authority",
+          "status": "pass",
+          "detail": "renounced — holdings cannot be frozen",
+          "points": 10
+        },
+        {
+          "id": "extensions",
+          "label": "Token extensions",
+          "status": "pass",
+          "detail": "none",
+          "points": 0
+        },
+        {
+          "id": "holders",
+          "label": "Holder concentration",
+          "status": "unknown",
+          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
+          "points": 0
+        },
+        {
+          "id": "gt-score",
+          "label": "CoinGecko GT Score",
+          "status": "warn",
+          "detail": "GT Score 44.35759740259739",
           "points": 5
+        }
+      ],
+      "reasons": [
+        "FDV $5.25M is 23.5x liquidity",
+        "GT Score 44.35759740259739"
+      ],
+      "solscanUrl": "https://solscan.io/token/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "onchainOk": true,
+      "holdersUnknown": true,
+      "gtScore": 44.35759740259739,
+      "isNew": true,
+      "verdictChanged": false,
+      "prevVerdict": null
+    },
+    {
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "baseMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "baseSymbol": "mihao",
+      "quoteSymbol": "SOL",
+      "createdAt": "2026-10-25T16:43:15Z",
+      "priceUsd": 0.002602926261,
+      "fdvUsd": 2448813.16220429,
+      "marketCapUsd": 2448813.16220429,
+      "liquidityUsd": 193419.1315,
+      "volume24hUsd": 189959.374261374,
+      "volume1hUsd": 5909.9779463128,
+      "buys24h": 1762,
+      "sells24h": 901,
+      "txns24h": 2663,
+      "priceChange24hPct": 5.7,
+      "priceChange1hPct": 0.48,
+      "dexId": "pumpswap",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "score": 75,
+      "verdict": "PASS",
+      "hardFail": null,
+      "checks": [
+        {
+          "id": "liquidity",
+          "label": "Liquidity",
+          "status": "pass",
+          "detail": "$193.4K in pool",
+          "points": 20
+        },
+        {
+          "id": "volume",
+          "label": "24h volume",
+          "status": "pass",
+          "detail": "$190.0K traded in 24h",
+          "points": 10
+        },
+        {
+          "id": "flow",
+          "label": "Buy/sell flow",
+          "status": "pass",
+          "detail": "1762 buys vs 901 sells (24h)",
+          "points": 5
+        },
+        {
+          "id": "fdv-ratio",
+          "label": "FDV / liquidity",
+          "status": "warn",
+          "detail": "FDV $2.45M is 12.7x liquidity",
+          "points": 0
+        },
+        {
+          "id": "age",
+          "label": "Pool age",
+          "status": "pass",
+          "detail": "launched 1117h ago",
+          "points": 0
         },
         {
           "id": "mint-auth",
@@ -313,233 +855,18 @@
         {
           "id": "gt-score",
           "label": "CoinGecko GT Score",
-          "status": "unknown",
-          "detail": "needs Analyst API key",
-          "points": 0
-        }
-      ],
-      "reasons": [
-        "very thin: $4.4K in pool"
-      ],
-      "solscanUrl": "https://solscan.io/token/HAYCQiyZ8TGEXsRZLFbdq6jNFMYxBjFpnVvhZXFspump",
-      "onchainOk": true,
-      "holdersUnknown": true,
-      "gtScore": null,
-      "isNew": true,
-      "verdictChanged": false,
-      "prevVerdict": null
-    },
-    {
-      "poolAddress": "CAS1HjqDAnK3WZ7M2bbraSytEgGZEjPU8HPDDGMeS6z5",
-      "name": "HALH / SOL",
-      "baseMint": "DWpgyd2UvXsqRUrbFBBrAxMhwZgymymHKqDz6Z4Upump",
-      "quoteMint": "So11111111111111111111111111111111111111112",
-      "baseSymbol": "HALH",
-      "quoteSymbol": "SOL",
-      "createdAt": "2026-12-11T05:03:30Z",
-      "priceUsd": 0.0000031275784728621984,
-      "fdvUsd": 6255.156946,
-      "marketCapUsd": null,
-      "liquidityUsd": 2467.6578,
-      "volume24hUsd": 37.6345285358,
-      "volume1hUsd": 37.6345285358,
-      "buys24h": 4,
-      "sells24h": 1,
-      "txns24h": 5,
-      "priceChange24hPct": 91.558,
-      "priceChange1hPct": 91.558,
-      "dexId": "pump-fun",
-      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/CAS1HjqDAnK3WZ7M2bbraSytEgGZEjPU8HPDDGMeS6z5",
-      "score": 45,
-      "verdict": "WATCH",
-      "hardFail": null,
-      "checks": [
-        {
-          "id": "liquidity",
-          "label": "Liquidity",
-          "status": "warn",
-          "detail": "very thin: $2.5K in pool",
-          "points": 0
-        },
-        {
-          "id": "volume",
-          "label": "24h volume",
-          "status": "warn",
-          "detail": "$38 traded in 24h — quiet",
-          "points": 0
-        },
-        {
-          "id": "flow",
-          "label": "Buy/sell flow",
           "status": "pass",
-          "detail": "4 buys vs 1 sells (24h)",
-          "points": 5
-        },
-        {
-          "id": "fdv-ratio",
-          "label": "FDV / liquidity",
-          "status": "pass",
-          "detail": "FDV $6.3K is 2.5x liquidity",
-          "points": 5
-        },
-        {
-          "id": "age",
-          "label": "Pool age",
-          "status": "pass",
-          "detail": "launched 1 min ago",
-          "points": 5
-        },
-        {
-          "id": "mint-auth",
-          "label": "Mint authority",
-          "status": "pass",
-          "detail": "renounced — no new tokens can be minted",
-          "points": 20
-        },
-        {
-          "id": "freeze-auth",
-          "label": "Freeze authority",
-          "status": "pass",
-          "detail": "renounced — holdings cannot be frozen",
+          "detail": "GT Score 83.48051948051948",
           "points": 10
-        },
-        {
-          "id": "extensions",
-          "label": "Token extensions",
-          "status": "pass",
-          "detail": "only benign: MetadataPointer, TokenMetadata",
-          "points": 0
-        },
-        {
-          "id": "holders",
-          "label": "Holder concentration",
-          "status": "unknown",
-          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
-          "points": 0
-        },
-        {
-          "id": "gt-score",
-          "label": "CoinGecko GT Score",
-          "status": "unknown",
-          "detail": "needs Analyst API key",
-          "points": 0
         }
       ],
       "reasons": [
-        "very thin: $2.5K in pool",
-        "$38 traded in 24h — quiet"
+        "FDV $2.45M is 12.7x liquidity"
       ],
-      "solscanUrl": "https://solscan.io/token/DWpgyd2UvXsqRUrbFBBrAxMhwZgymymHKqDz6Z4Upump",
+      "solscanUrl": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
       "onchainOk": true,
       "holdersUnknown": true,
-      "gtScore": null,
-      "isNew": true,
-      "verdictChanged": false,
-      "prevVerdict": null
-    },
-    {
-      "poolAddress": "7eHE6fr4rAhg4P4aUURgu1u9FcFsEJLV423eguEFfqp4",
-      "name": "Lone / SOL",
-      "baseMint": "EZYyEGEpYWhALdLnsh5NqMQ3R4ihpVCJVJe8SoXUpump",
-      "quoteMint": "So11111111111111111111111111111111111111112",
-      "baseSymbol": "Lone",
-      "quoteSymbol": "SOL",
-      "createdAt": "2026-12-11T05:03:37Z",
-      "priceUsd": 6.401737234333592e-7,
-      "fdvUsd": 2431.221472,
-      "marketCapUsd": null,
-      "liquidityUsd": 2277.4178,
-      "volume24hUsd": 567.9408659647,
-      "volume1hUsd": 567.9408659647,
-      "buys24h": 13,
-      "sells24h": 7,
-      "txns24h": 20,
-      "priceChange24hPct": -26.321,
-      "priceChange1hPct": -26.321,
-      "dexId": "pump-fun",
-      "geckoTerminalUrl": "https://www.geckoterminal.com/solana/pools/7eHE6fr4rAhg4P4aUURgu1u9FcFsEJLV423eguEFfqp4",
-      "score": 50,
-      "verdict": "WATCH",
-      "hardFail": null,
-      "checks": [
-        {
-          "id": "liquidity",
-          "label": "Liquidity",
-          "status": "warn",
-          "detail": "very thin: $2.3K in pool",
-          "points": 0
-        },
-        {
-          "id": "volume",
-          "label": "24h volume",
-          "status": "pass",
-          "detail": "$568 traded in 24h",
-          "points": 5
-        },
-        {
-          "id": "flow",
-          "label": "Buy/sell flow",
-          "status": "pass",
-          "detail": "13 buys vs 7 sells (24h)",
-          "points": 5
-        },
-        {
-          "id": "fdv-ratio",
-          "label": "FDV / liquidity",
-          "status": "pass",
-          "detail": "FDV $2.4K is 1.1x liquidity",
-          "points": 5
-        },
-        {
-          "id": "age",
-          "label": "Pool age",
-          "status": "pass",
-          "detail": "launched 1 min ago",
-          "points": 5
-        },
-        {
-          "id": "mint-auth",
-          "label": "Mint authority",
-          "status": "pass",
-          "detail": "renounced — no new tokens can be minted",
-          "points": 20
-        },
-        {
-          "id": "freeze-auth",
-          "label": "Freeze authority",
-          "status": "pass",
-          "detail": "renounced — holdings cannot be frozen",
-          "points": 10
-        },
-        {
-          "id": "extensions",
-          "label": "Token extensions",
-          "status": "pass",
-          "detail": "only benign: MetadataPointer, TokenMetadata",
-          "points": 0
-        },
-        {
-          "id": "holders",
-          "label": "Holder concentration",
-          "status": "unknown",
-          "detail": "unavailable (RPC rate-limited (https://solana.publicnode.com): Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode)",
-          "points": 0
-        },
-        {
-          "id": "gt-score",
-          "label": "CoinGecko GT Score",
-          "status": "unknown",
-          "detail": "needs Analyst API key",
-          "points": 0
-        }
-      ],
-      "reasons": [
-        "very thin: $2.3K in pool"
-      ],
-      "solscanUrl": "https://solscan.io/token/EZYyEGEpYWhALdLnsh5NqMQ3R4ihpVCJVJe8SoXUpump",
-      "onchainOk": true,
-      "holdersUnknown": true,
-      "gtScore": null,
+      "gtScore": 83.48051948051948,
       "isNew": true,
       "verdictChanged": false,
       "prevVerdict": null

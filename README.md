@@ -123,26 +123,28 @@ npm test            # 11/11 pass
 npm run scan        # live scan, public mode (no key)
 ```
 
-Latest verified run (public mode, no API key yet):
-
-![CLI scan](screenshots/cli.png)
+Latest verified run (Analyst mode, key configured 11 Dec 2026):
 
 ```
-[scout] mode=public — discovering new Solana pools via CoinGecko…
-[scout] discovered 20 pools
-[scout] 5 pass the first screen; deep-checking 5
-[scout] STRN / SOL — PASS 75 (liq $68715, mint renounced)
-[scout] QBTC / SOL — WATCH 62 (liq $10347, mint renounced)
-[scout] Comeandsee / SOL — WATCH 55 (liq $4407, mint renounced)
-[scout] HALH / SOL — WATCH 45 (liq $2468, mint renounced)
-[scout] Lone / SOL — WATCH 50 (liq $2277, mint renounced)
-summary: 1 PASS · 4 WATCH · 0 RISKY
+[scout] mode=analyst — discovering new Solana pools via CoinGecko…
+[scout] megafilter added 20 candidates
+[scout] discovered 40 pools
+[scout] 24 pass the first screen; deep-checking 8
+[scout] YZY / USDC — PASS 80 (liq $37259987, mint renounced)
+[scout] TRUMP / USDC — WATCH 60 (liq $3252054, mint renounced)
+[scout] CASH / USDC — RISKY -25 (liq $2676321, mint LIVE)
+[scout] SPCX / USDC — RISKY -10 (liq $2570753, mint LIVE)
+[scout] CLAUDIA / SOL — PASS 75 (liq $476870, mint renounced)
+[scout] TripleT / SOL — PASS 80 (liq $260218, mint renounced)
+[scout] ETCHY / SOL — PASS 70 (liq $223118, mint renounced)
+[scout] mihao / SOL — PASS 75 (liq $193419, mint renounced)
+summary: 5 PASS · 1 WATCH · 2 RISKY
 ```
 
-Full brief: [`briefs/latest.md`](briefs/latest.md). Known limits of the public
-mode (documented, not hidden): holder concentration is often "unknown" because
-public Solana RPCs throttle `getTokenLargestAccounts`, and GT Score needs the
-Analyst key — both resolve once the key is configured.
+Full brief: [`briefs/latest.md`](briefs/latest.md). Known limits
+(documented, not hidden): holder concentration is often "unknown" because
+public Solana RPCs throttle `getTokenLargestAccounts`; GT Score now works
+with the Analyst key configured.
 
 ## Demo video
 
